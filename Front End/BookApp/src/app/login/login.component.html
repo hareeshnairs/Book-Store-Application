@@ -1,0 +1,17 @@
+
+<div class="d-flex flex-column justify-content-center align-items-center vh-100">
+    <h3 class="mb-4 text-center text-primary fw-light">Login to your Book Store</h3>
+<div class="mb-3">
+    <form (ngSubmit)="onLogin()">
+    <label class="form-label" for="emaillabel">Email</label>
+    <input class="form-control w-100" type="email" id="emailinput" name="emailinput" [(ngModel)]="Users.email">
+    <br>
+    <label class="form-label" for="passwordlabel">Password</label>
+    <input class="form-control w-100" type="password" id="passwordinput" name="passwordinput" [(ngModel)]="Users.password">
+    <br>
+    <button class="btn btn-primary">Login</button>
+    
+    <button type="button" (click)="register()" class="btn btn-secondary btn-sm" style="margin-left: 10px;">Register</button>
+</form>
+</div>
+</div>

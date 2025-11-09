@@ -1,0 +1,29 @@
+<H1 class="text-center">Book List</H1>
+<div class="d-flex" role="search">
+<input class="form-control  w-25 me-2" (keyup)="onSearchChange()" type="text" name="searchbar" placeholder="Search by name"  [(ngModel)]="searchString">
+<button class="btn btn-primary" (click)="showingavailablepage()">Show all</button>
+<!-- <button class="btn btn-primary" (click)="onSearchChange()">Search</button> -->
+</div>
+<br>
+<div class="container">
+<table class="table">
+<tr>
+    <th>ID</th>
+    <th>NAME</th>
+    <th >AUTHOUR</th>
+    
+    <th>PRICE</th>
+    <th>ACTION</th>
+</tr>
+
+<tr *ngFor="let book of books">
+    <td>{{book.id}}</td>
+    <td>{{book.name}}</td>
+    <td>{{book.authour}}</td>
+    <td>{{book.price}}</td>
+    <td><button (click)="editpage(book.id)" class="btn btn-primary">Edit</button></td>
+</tr>
+</table>
+
+
+</div>

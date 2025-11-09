@@ -1,0 +1,50 @@
+<div class="login1" *ngIf = "pagecontroller=='login'">
+<app-login (loginevent)="loginevent()" (registerevent)="registerevent()"></app-login>
+</div>
+
+
+
+<div class="register1" *ngIf = "pagecontroller=='register'">
+<app-register (loginshowevent)="loginshowevent()"></app-register>
+</div>
+
+
+
+  <div class="navbar1" *ngIf = "pagecontroller!='login' &&  pagecontroller !='register'">
+<nav class="navbar navbar-expand-lg navbar-light bg-dark">
+
+  <Ul class="navbar-nav">
+
+    <li class="navitem">
+      <a routerLink="/home" routerLinkActive="active" class="nav-link text-white">Home</a>
+    </li>
+    <li class="navitem">
+      <a routerLink="/booklist" routerLinkActive="active" class="nav-link text-white">Available Books</a>
+    </li>
+    <li class="navitem">
+      <a routerLink="/addbook" routerLinkActive="active" class="nav-link text-white">Add Books</a>
+    </li>
+    <li class="navitem">
+      <!-- <a routerLink="/login" routerLinkActive="active" class="nav-link text-white">Log Out</a> -->
+       <button (click)="showlogin()" class="nav-link text-white">Log Out</button>
+    </li>
+  </Ul>
+</nav>
+</div>
+
+
+
+
+<div class="conatiner" *ngIf = "pagecontroller!='login' &&  pagecontroller !='register'">
+<router-outlet></router-outlet> 
+</div>
+
+
+
+<div class="footer1" *ngIf = "pagecontroller!='login' &&  pagecontroller !='register'">
+<footer class="footer">
+<div class="container">
+<span>  copyright19910, Online Book Store,2001</span>
+</div>
+</footer>
+</div>
